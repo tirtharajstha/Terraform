@@ -7,5 +7,5 @@ resource "aws_instance" "ec2-instance" {
   tags = {
     Name    = "raween280@gmail.com"
     Project = "devops-tirtharaj"
-}
+  }
 }

@@ -1,14 +1,31 @@
-# Terraform working directories
+# Terraform generated files
 **/.terraform/
-
-# Terraform state
+**/.terraform.d/
 *.tfstate
 *.tfstate.*
-
-# Terraform variables and plans
-*.tfvars
 *.tfplan
 
-# Sensitive keys
+# Sensitive Terraform variables
+*.tfvars
+
+# SSH private keys and key pairs
+**/devops-kp-tirtharaj
+**/devops-kp-tirtharaj.pub
 *.pem
 *.key
+
+# SSH and system configuration
+**/.ssh/
+**/.bashrc
+**/.bash_logout
+**/.profile
+**/.cache/
+**/.vbox_version
+**/.wget-hsts
+
+# Vim temporary files
+**/.*.sw?
+**/*.swp
+**/*.swo
+**/*.swn
+**/*.swm
